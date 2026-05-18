@@ -1,0 +1,10 @@
+{
+  "name": "Dr Pepper: Taste Different",
+  "description": "High-converting premium brand experience for Dr Pepper. Cinematic UI, interactive flavor storytelling, and AI-powered recommendations.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
